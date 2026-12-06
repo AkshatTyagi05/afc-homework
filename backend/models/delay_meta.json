@@ -1,0 +1,33 @@
+{
+  "features": [
+    "order_qty_norm",
+    "bom_depth_norm",
+    "component_count_norm",
+    "lead_time_norm",
+    "customization",
+    "mode_road_ltl",
+    "mode_dedicated",
+    "mode_installation",
+    "plant_ecotech_12"
+  ],
+  "metrics": {
+    "accuracy": 0.7125,
+    "precision": 0.7087,
+    "recall": 0.6966,
+    "f1": 0.7026,
+    "confusion_matrix": {
+      "tp": 163,
+      "fp": 67,
+      "fn": 71,
+      "tn": 179
+    },
+    "train_rows": 1920,
+    "test_rows": 480,
+    "split": "random 80/20; seeded",
+    "data_source": "synthetic AFC-mapped",
+    "notes": [
+      "Generated examples; not actual AFC outcomes."
+    ],
+    "disclaimer": "Demo proxy model; not validated on AFC deliveries."
+  }
+}

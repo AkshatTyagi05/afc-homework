@@ -1,0 +1,29 @@
+{
+  "window": 8,
+  "scales": {
+    "AFC-CH-CAFETERIA-01": 17.35987951807229,
+    "AFC-CH-LEATHER-01": 13.042771084337351,
+    "AFC-CH-MESH-ERG01": 33.038674698795184,
+    "AFC-CH-NUVORA-01": 16.059156626506024,
+    "AFC-CH-TRAINING-01": 21.82168674698795,
+    "AFC-SOFT-LOUNGE-01": 6.070240963855422,
+    "AFC-ST-COMPACTOR-01": 5.158795180722891,
+    "AFC-ST-LOCKER-6D": 9.033975903614458,
+    "AFC-ST-METAL-2D": 8.403012048192771,
+    "AFC-ST-PRELAM-3D": 11.739277108433736,
+    "AFC-TB-CAFE-1200": 9.565060240963858,
+    "AFC-TB-MEETING-2400": 7.531807228915662,
+    "AFC-WS-ADAPTABLE-1500": 14.437469879518071,
+    "AFC-WS-DESKING-1400": 19.420722891566268,
+    "AFC-WS-PANELPRO-1200": 24.400120481927708
+  },
+  "metrics": {
+    "mae": 1.3814,
+    "rmse": 1.8742,
+    "test_windows": 315,
+    "train_windows": 1125,
+    "split": "chronological per SKU, last 20% held out",
+    "units": "items per week"
+  },
+  "training_note": "Demo forecast; Superstore category proxies and/or synthetic data, not AFC actuals."
+}

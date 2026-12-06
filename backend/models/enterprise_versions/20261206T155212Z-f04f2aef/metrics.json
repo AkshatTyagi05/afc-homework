@@ -1,0 +1,60 @@
+{
+  "model_version": "20261206T155212Z-f04f2aef",
+  "data_source": "synthetic demo data, not real AFC observations",
+  "seed": 416,
+  "validation": "Independent held-out synthetic samples; not production validation.",
+  "forecast": {
+    "mae": 4.962481498718262,
+    "rmse": 6.137812079363625,
+    "coverage_p10_p90": 0.7569444444444444,
+    "test_samples": 144,
+    "note": "Per-week quantiles sorted after inference; coverage is empirical and uncalibrated."
+  },
+  "risk": {
+    "roc_auc": 0.5966551893753074,
+    "precision": 0.504950495049505,
+    "recall": 0.4766355140186916,
+    "confusion_matrix": [
+      [
+        83,
+        50
+      ],
+      [
+        56,
+        51
+      ]
+    ],
+    "confusion_matrix_order": [
+      "not_delayed",
+      "delayed"
+    ],
+    "delay_days": {
+      "mae": 0.820601761341095,
+      "rmse": 0.9788209358905533
+    },
+    "test_samples": 240
+  },
+  "telemetry": {
+    "threshold": 0.25951120257377625,
+    "threshold_basis": "95th percentile of separate normal synthetic validation set",
+    "roc_auc": 1.0,
+    "precision": 0.9493670886075949,
+    "recall": 1.0,
+    "confusion_matrix": [
+      [
+        142,
+        8
+      ],
+      [
+        0,
+        150
+      ]
+    ],
+    "confusion_matrix_order": [
+      "normal",
+      "simulated_bearing_fault"
+    ],
+    "test_samples": 300
+  },
+  "training_seconds": 4.798993627000073
+}
